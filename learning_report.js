@@ -291,7 +291,7 @@ async function main(args) {
 // OpenClaw Skill 导出
 module.exports = {
   name: 'learning-report',
-  description: '查询员工学习进度并进行分析点评',
+  description: '查询学员学习档案并进行分析点评',
   version: '1.0.0',
   parameters: {
     userName: {
